@@ -1,0 +1,336 @@
+
+Nov 07, 2024 20:31:40.07 NEW SESSION
+Nov 07, 2024 20:31:40.09 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 07, 2024 20:31:40.09 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+
+Nov 08, 2024 15:05:27.95 NEW SESSION
+Nov 08, 2024 15:05:27.96 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 08, 2024 15:05:27.96 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 08, 2024 15:05:28.04 [34040:55156:1108/150528.043:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 15:05:51.75 [34040:55156:1108/150551.758:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 15:06:32.58 [34040:55156:1108/150632.580:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 15:08:00.44 [34040:55156:1108/150800.443:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 15:10:58.34 [34040:55156:1108/151058.348:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 15:18:07.34 [34040:55156:1108/151807.341:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 08, 2024 15:19:37.77 [34040:55156:1108/151937.769:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 08, 2024 15:19:38.36 [34040:55156:1108/151938.363:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 16:37:37.58 [34040:55156:1108/163737.585:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 08, 2024 16:38:02.93 [34040:55156:1108/163802.938:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+
+Nov 08, 2024 22:01:44.84 NEW SESSION
+Nov 08, 2024 22:01:44.85 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 08, 2024 22:01:44.85 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 08, 2024 22:01:50.94 [54540:51592:1108/220150.940:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 08, 2024 22:02:19.57 [54540:51592:1108/220219.578:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 11, 2024 14:29:29.42 NEW SESSION
+Nov 11, 2024 14:29:29.43 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 11, 2024 14:29:29.43 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 11, 2024 14:29:29.48 [9552:28628:1111/142929.486:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 11, 2024 14:29:59.74 [9552:28628:1111/142959.746:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 11, 2024 14:30:59.18 [9552:28628:1111/143059.183:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 11, 2024 14:32:48.06 [9552:28628:1111/143248.064:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 11, 2024 14:35:02.41 [9552:28628:1111/143502.412:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 11, 2024 14:35:53.41 [9552:28628:1111/143553.411:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 11, 2024 14:41:11.35 [9552:7500:1111/144111.353:ERROR:device_event_log_impl.cc(201)] [14:41:11.318] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Nov 11, 2024 14:43:20.70 [9552:28628:1111/144320.700:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 13, 2024 24:40:53.67 NEW SESSION
+Nov 13, 2024 24:40:53.69 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 13, 2024 24:40:53.69 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 13, 2024 24:40:54.14 [38392:43012:1113/004054.147:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 13, 2024 24:41:22.85 [38392:43012:1113/004122.857:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 13, 2024 24:42:14.22 [38392:43012:1113/004214.223:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 14, 2024 12:34:54.66 NEW SESSION
+Nov 14, 2024 12:34:54.69 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 12:34:54.69 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 12:34:54.69 [12544:12884:1114/123454.681:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 12:35:15.91 [12544:12884:1114/123515.913:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 12:36:07.25 [12544:12884:1114/123607.252:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 14:01:26.65 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 14:01:26.66 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 14:01:26.83 [17144:5100:1114/140126.838:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 14, 2024 14:01:47.68 [17144:5100:1114/140147.687:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 14, 2024 14:01:47.88 [17144:5100:1114/140147.887:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 14, 2024 14:02:15.77 [17144:5100:1114/140215.775:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+Nov 14, 2024 14:02:32.06 [17144:5100:1114/140232.067:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 14, 2024 14:03:18.14 [17144:5100:1114/140318.149:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 14, 2024 14:04:09.52 [17144:5100:1114/140409.522:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 14, 2024 14:07:27.35 [17144:5100:1114/140727.357:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 14:12:54.39 [17144:5100:1114/141254.396:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 14:17:17.45 [17144:5100:1114/141717.456:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 14, 2024 14:35:31.37 [17144:5100:1114/143531.370:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 14, 2024 14:35:31.45 [17144:5100:1114/143531.452:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+Nov 14, 2024 15:40:23.85 [17144:5100:1114/154023.850:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 14, 2024 15:41:29.10 [17144:5100:1114/154129.108:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+
+Nov 14, 2024 18:14:44.25 NEW SESSION
+Nov 14, 2024 18:14:44.26 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 18:14:44.26 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 18:14:45.58 [23392:26324:1114/181445.588:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:15:06.82 [23392:26324:1114/181506.819:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:15:48.90 [23392:26324:1114/181548.901:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:17:43.53 [23392:26324:1114/181743.537:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:21:00.40 [23392:26324:1114/182100.402:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:27:27.01 [23392:26324:1114/182727.017:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:41:32.76 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 18:41:32.76 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 18:41:33.91 [14880:18192:1114/184133.916:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:41:58.23 [14880:18192:1114/184158.231:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:42:44.78 [14880:18192:1114/184244.784:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:44:34.78 [14880:18192:1114/184434.785:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:48:21.37 [14880:18192:1114/184821.373:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 18:56:11.52 [14880:18192:1114/185611.525:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:00:59.18 [14880:18192:1114/190059.183:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 14, 2024 19:14:40.25 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 19:14:40.26 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 19:14:41.38 [6520:29392:1114/191441.382:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:15:02.61 [6520:29392:1114/191502.615:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:16:02.82 [6520:29392:1114/191602.829:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:17:55.54 [6520:29392:1114/191755.544:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:22:11.06 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 19:22:11.06 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 19:22:13.41 [29444:17928:1114/192213.410:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:22:36.16 [29444:17928:1114/192236.168:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:23:20.56 [29444:17928:1114/192320.562:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:25:19.38 [29444:17928:1114/192519.380:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:28:36.67 [29444:17928:1114/192836.672:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:34:36.89 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 19:34:36.89 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 19:34:37.39 [25900:28512:1114/193437.392:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:35:01.96 [25900:28512:1114/193501.960:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:35:46.80 [25900:28512:1114/193546.804:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:37:19.57 [25900:28512:1114/193719.578:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:41:12.14 [25900:28512:1114/194112.145:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 19:48:25.41 [25900:28512:1114/194825.414:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:40:22.83 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 21:40:22.83 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 21:40:23.34 [24912:9236:1114/214023.345:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:40:49.74 [24912:9236:1114/214049.743:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:41:34.06 [24912:9236:1114/214134.064:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:43:04.89 [24912:9236:1114/214304.891:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:46:38.21 [24912:9236:1114/214638.211:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:53:31.87 [24912:9236:1114/215331.878:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 21:57:43.62 [24912:9236:1114/215743.626:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 14, 2024 21:57:43.62 [24912:9236:1114/215743.628:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 14, 2024 22:21:09.23 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 14, 2024 22:21:09.23 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 14, 2024 22:21:09.90 [2656:804:1114/222109.901:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 22:21:39.44 [2656:804:1114/222139.448:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 14, 2024 22:22:22.61 [2656:804:1114/222222.609:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 15, 2024 15:23:54.14 NEW SESSION
+Nov 15, 2024 15:23:54.15 [19788:12968:1115/152354.143:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:23:54.97 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 15, 2024 15:23:54.98 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 15, 2024 15:24:19.47 [19788:12968:1115/152419.473:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:25:10.12 [19788:12968:1115/152510.126:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:26:48.29 [19788:12968:1115/152648.295:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:30:30.60 [19788:12968:1115/153030.599:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:36:21.12 [19788:12968:1115/153621.122:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 15:55:51.81 [19788:12968:1115/155551.818:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 15, 2024 16:37:35.58 [19788:12968:1115/163735.589:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 16:37:36.08 [19788:8648:1115/163736.084:ERROR:gcm_message_cryptographer.cc(374)] Unable to transform the record.
+Nov 15, 2024 16:37:57.80 [19788:12968:1115/163757.804:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 16:38:43.42 [19788:12968:1115/163843.426:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 15, 2024 16:48:44.95 [19788:12968:1115/164844.959:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 15, 2024 17:09:20.43 [19788:12968:1115/170920.432:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 15, 2024 17:09:42.43 [19788:12968:1115/170942.434:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+Nov 15, 2024 17:10:55.62 [19788:12968:1115/171055.618:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 15, 2024 17:12:36.97 [19788:12968:1115/171236.975:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+Nov 15, 2024 17:18:30.03 [19788:8648:1115/171830.037:ERROR:device_event_log_impl.cc(201)] [17:18:30.037] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Nov 15, 2024 17:26:41.06 [19788:12968:1115/172641.069:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 15, 2024 17:28:55.12 [19788:12968:1115/172855.125:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 15, 2024 17:30:20.64 [19788:12968:1115/173020.648:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+
+Nov 16, 2024 10:39:16.92 NEW SESSION
+Nov 16, 2024 10:39:16.92 [9860:16200:1116/103916.920:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 10:39:17.64 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 10:39:17.65 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 10:39:39.96 [9860:16200:1116/103939.966:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 10:40:23.88 [9860:16200:1116/104023.888:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 10:41:44.71 [9860:16200:1116/104144.715:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 16, 2024 12:21:24.58 NEW SESSION
+Nov 16, 2024 12:21:24.59 [1784:8564:1116/122124.585:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 12:21:25.26 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 12:21:25.28 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 12:21:46.94 [1784:8564:1116/122146.944:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 16, 2024 15:57:43.35 NEW SESSION
+Nov 16, 2024 15:57:43.36 [24276:23352:1116/155743.352:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 15:57:43.77 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 15:57:43.78 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 15:58:09.09 [24276:23352:1116/155809.091:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 15:58:55.69 [24276:23352:1116/155855.696:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:06:05.83 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 16:06:05.83 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 16:06:05.99 [14620:6248:1116/160605.997:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:37:11.86 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 16:37:11.86 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 16:37:12.66 [10976:11452:1116/163712.665:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:37:35.90 [10976:11452:1116/163735.901:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:38:30.24 [10976:11452:1116/163830.242:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:38:51.27 [10976:11452:1116/163851.277:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 16, 2024 16:40:24.95 [10976:11452:1116/164024.953:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 16, 2024 16:40:25.85 [10976:11452:1116/164025.853:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 16, 2024 16:41:54.85 [10976:11452:1116/164154.851:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 16, 2024 16:43:25.05 [10976:11452:1116/164325.052:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 16, 2024 16:44:19.66 [10976:11452:1116/164419.667:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:49:50.01 [10976:11452:1116/164950.012:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 16:50:54.80 [10976:11452:1116/165054.800:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+
+Nov 16, 2024 23:01:02.67 NEW SESSION
+Nov 16, 2024 23:01:02.68 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 16, 2024 23:01:02.68 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#141 is a dynamic-sized tensor).
+Nov 16, 2024 23:01:03.02 [9320:22892:1116/230103.028:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 23:01:25.04 [9320:22892:1116/230125.049:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 23:02:10.48 [9320:22892:1116/230210.488:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 23:03:46.56 [9320:22892:1116/230346.564:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 16, 2024 23:06:47.39 [9320:22892:1116/230647.394:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 22, 2024 21:54:30.72 NEW SESSION
+Nov 22, 2024 21:54:30.72 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 22, 2024 21:54:30.73 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Nov 22, 2024 21:54:38.19 [41876:18352:1122/215438.189:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 21:55:06.74 [41876:18352:1122/215506.739:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 21:56:05.38 [41876:18352:1122/215605.382:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 21:56:21.15 [41876:18352:1122/215621.157:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 22, 2024 21:56:21.15 [41876:18352:1122/215621.157:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Nov 22, 2024 21:56:54.68 [41876:18352:1122/215654.687:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 22, 2024 21:57:53.14 [41876:18352:1122/215753.139:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 22:01:16.82 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 22, 2024 22:01:16.82 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Nov 22, 2024 22:01:20.84 [28528:47040:1122/220120.841:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 22:01:42.58 [28528:47040:1122/220142.585:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 22:02:31.22 [28528:47040:1122/220231.221:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 22:04:06.36 [28528:47040:1122/220406.360:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 22, 2024 22:06:24.10 [28528:47040:1122/220624.101:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Nov 22, 2024 22:06:59.77 [28528:47040:1122/220659.777:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -7
+Nov 22, 2024 22:09:42.30 [28528:47040:1122/220942.306:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 22, 2024 22:15:46.33 [28528:47040:1122/221546.333:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 28, 2024 20:18:24.66 NEW SESSION
+Nov 28, 2024 20:18:24.67 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 28, 2024 20:18:24.67 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Nov 28, 2024 20:18:25.00 [22916:3808:1128/201825.008:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:18:50.34 [22916:3808:1128/201850.340:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:19:33.28 [22916:3808:1128/201933.283:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:21:25.30 [22916:3808:1128/202125.306:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:25:20.57 [22916:3808:1128/202520.578:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:32:23.92 [22916:3808:1128/203223.925:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 20:32:39.75 [22916:3808:1128/203239.757:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 28, 2024 20:34:33.34 [22916:3808:1128/203433.348:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Nov 28, 2024 21:16:03.98 [22916:3808:1128/211603.980:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Nov 28, 2024 21:16:49.46 [22916:3808:1128/211649.464:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+Nov 28, 2024 22:16:01.07 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 28, 2024 22:16:01.07 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Nov 28, 2024 22:16:01.15 [24992:9316:1128/221601.157:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 22:16:23.62 [24992:9316:1128/221623.626:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 22:17:11.87 [24992:9316:1128/221711.875:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 22:18:57.96 [24992:9316:1128/221857.960:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 22:21:49.61 [24992:9316:1128/222149.610:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Nov 28, 2024 22:28:59.87 [24992:9316:1128/222859.873:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Dec 02, 2024 21:14:52.58 NEW SESSION
+Dec 02, 2024 21:14:52.59 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 02, 2024 21:14:52.59 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 02, 2024 21:14:52.63 [2900:27244:1202/211452.638:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 02, 2024 21:15:17.37 [2900:27244:1202/211517.370:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Dec 03, 2024 23:22:01.49 NEW SESSION
+Dec 03, 2024 23:22:01.50 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 03, 2024 23:22:01.50 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 03, 2024 23:22:01.84 [21584:20124:1203/232201.846:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:22:28.38 [21584:20124:1203/232228.381:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:30:57.79 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 03, 2024 23:30:57.79 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 03, 2024 23:30:58.15 [23900:17688:1203/233058.152:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:31:20.56 [23900:17688:1203/233120.567:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:32:17.70 [23900:17688:1203/233217.702:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:33:39.89 [23900:17688:1203/233339.895:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:36:37.42 [23900:17688:1203/233637.429:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:43:23.48 [23900:17688:1203/234323.489:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 03, 2024 23:56:19.21 [23900:11412:1203/235619.212:ERROR:device_event_log_impl.cc(201)] [23:56:19.202] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+
+Dec 05, 2024 19:25:39.84 NEW SESSION
+Dec 05, 2024 19:25:39.85 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 05, 2024 19:25:39.86 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 05, 2024 19:25:40.15 [57156:52104:1205/192540.159:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 05, 2024 19:26:04.80 [57156:52104:1205/192604.800:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 05, 2024 19:26:49.04 [57156:52104:1205/192649.040:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 05, 2024 19:28:24.95 [57156:52104:1205/192824.949:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Dec 06, 2024 13:39:03.64 NEW SESSION
+Dec 06, 2024 13:39:03.64 [1712:8064:1206/133903.642:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 13:39:03.65 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 06, 2024 13:39:03.65 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 06, 2024 13:39:33.25 [1712:8064:1206/133933.252:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 13:40:21.72 [1712:8064:1206/134021.725:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:11:42.16 [21028:21340:1206/151142.166:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:11:42.62 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 06, 2024 15:11:42.63 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 06, 2024 15:12:04.22 [21028:21340:1206/151204.220:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:12:57.06 [21028:21340:1206/151257.065:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:14:30.66 [21028:21340:1206/151430.661:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:17:19.55 [21028:21340:1206/151719.556:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:18:52.17 [21028:21340:1206/151852.173:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Dec 06, 2024 15:24:52.36 [21028:21340:1206/152452.360:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -7
+Dec 06, 2024 15:24:52.69 [21028:21340:1206/152452.690:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 15:26:24.56 [21028:21340:1206/152624.561:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Dec 06, 2024 16:46:33.81 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 06, 2024 16:46:33.82 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 06, 2024 16:46:33.95 [19348:23088:1206/164633.951:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 16:47:01.03 [19348:23088:1206/164701.036:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 16:47:49.56 [19348:23088:1206/164749.559:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 16:49:26.43 [19348:23088:1206/164926.438:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 16:52:45.10 [19348:23088:1206/165245.102:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 16:58:14.72 [19348:23088:1206/165814.724:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 06, 2024 17:31:51.79 [19348:23088:1206/173151.794:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Dec 06, 2024 17:31:57.69 [19348:23088:1206/173157.691:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Dec 06, 2024 18:09:09.06 [19348:23088:1206/180909.066:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Dec 06, 2024 18:36:03.77 [19348:23088:1206/183603.772:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Dec 06, 2024 18:36:27.14 [19348:23088:1206/183627.143:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -118
+Dec 06, 2024 18:37:39.78 [19348:23088:1206/183739.786:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -202
+
+Dec 07, 2024 14:20:54.59 NEW SESSION
+Dec 07, 2024 14:20:54.60 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 07, 2024 14:20:54.60 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 07, 2024 14:20:54.96 [10572:9128:1207/142054.967:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 14:21:15.27 [10572:9128:1207/142115.275:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 14:22:05.96 [10572:9128:1207/142205.966:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Dec 07, 2024 14:22:17.94 [10572:9128:1207/142217.941:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Dec 07, 2024 14:22:17.94 [10572:9128:1207/142217.948:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Dec 07, 2024 14:22:21.42 [10572:25108:1207/142221.421:ERROR:device_event_log_impl.cc(201)] [14:22:21.421] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 07, 2024 14:22:31.48 [10572:9128:1207/142231.489:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Dec 07, 2024 14:22:42.18 [10572:9128:1207/142242.188:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+
+Dec 07, 2024 23:31:51.76 NEW SESSION
+Dec 07, 2024 23:31:51.77 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 07, 2024 23:31:51.77 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Dec 07, 2024 23:31:52.09 [17416:20256:1207/233152.095:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 23:32:23.41 [17416:20256:1207/233223.416:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 23:33:21.38 [17416:20256:1207/233321.388:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 23:34:05.81 [17416:3408:1207/233405.814:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:06.40 [17416:3408:1207/233406.405:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:06.76 [17416:3408:1207/233406.760:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:06.87 [17416:3408:1207/233406.873:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:06.99 [17416:3408:1207/233406.993:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:07.37 [17416:3408:1207/233407.378:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:07.48 [17416:3408:1207/233407.488:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:07.60 [17416:3408:1207/233407.608:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:13.26 [17416:3408:1207/233413.267:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:16.60 [17416:3408:1207/233416.601:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:16.70 [17416:3408:1207/233416.703:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:34:16.95 [17416:3408:1207/233416.955:ERROR:page_load_metrics_update_dispatcher.cc(179)] Invalid first_paint 0.194 s for first_image_paint 0.179 s
+Dec 07, 2024 23:35:09.93 [17416:20256:1207/233509.930:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Dec 07, 2024 23:38:10.27 [17416:20256:1207/233810.277:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Jan 04, 2025 14:32:03.70 NEW SESSION
+Jan 04, 2025 14:32:03.70 Created TensorFlow Lite XNNPACK delegate for CPU.
+Jan 04, 2025 14:32:03.70 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Jan 04, 2025 14:32:03.85 [7884:15904:0104/143203.849:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Jan 04, 2025 14:32:26.06 [7884:15904:0104/143226.067:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Jan 04, 2025 14:33:24.76 [7884:15904:0104/143324.760:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Jan 04, 2025 14:34:47.81 [7884:15904:0104/143447.812:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
